@@ -1,0 +1,32 @@
+{
+  "schema": "cutflow/1",
+  "project": "链路测试",
+  "profile": "tutorial",
+  "aspect": "16:9",
+  "voice": "audio/pulse.wav",
+  "music": "",
+  "sounds": [],
+  "shots": [
+    {
+      "duration": 1,
+      "source": "assets/1.mp4",
+      "text": "三秒链路测试",
+      "title": "先看结果",
+      "fx": "cut"
+    },
+    {
+      "duration": 1,
+      "source": "assets/2.mp4",
+      "text": "推近并提示",
+      "title": "跟随操作",
+      "fx": "zoom"
+    },
+    {
+      "duration": 1,
+      "source": "assets/3.mp4",
+      "text": "核对音画与结尾",
+      "title": "检查成片",
+      "fx": "fade"
+    }
+  ]
+}

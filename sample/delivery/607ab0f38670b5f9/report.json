@@ -1,0 +1,22 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "frames": 90,
+  "fps": 30.0,
+  "codec": "h264",
+  "audio": "aac",
+  "seconds": 3.0,
+  "av_delta": 0.0,
+  "warnings": [],
+  "sources": {
+    "assets/1.mp4": "1d53513dc16ad594d06d3fe6bdda6e8e0c6023fbe4734df1732160b219a86e6a",
+    "assets/2.mp4": "75cef56450cf10adce82f186053542853090b8c78db8f59f4d6a4b7308e220da",
+    "assets/3.mp4": "98a8cf3112fceeb2a84eb24ad01e0f61fe9212c2186e3721af5f80250bd0252c",
+    "audio/pulse.wav": "742302a8b1c988b532cfc50291d0c93f9f47a668aa8c5b74322909c4845e5c84"
+  },
+  "sha256": "6b3c8599d8a46fb2db949c44720b30396d2ddbfec0a26c9f11bdd7a37d96a276",
+  "cached_shots": 0,
+  "elapsed": 2.25,
+  "font": "Noto Sans CJK SC",
+  "mode": "export"
+}

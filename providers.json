@@ -1,0 +1,192 @@
+{
+  "p0": [
+    "DeepSeek",
+    "https://api.deepseek.com/chat/completions",
+    "deepseek-chat"
+  ],
+  "p1": [
+    "通义千问 · 百炼",
+    "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "qwen-plus"
+  ],
+  "p2": [
+    "智谱 GLM",
+    "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+    "glm-4.5-air"
+  ],
+  "p3": [
+    "月之暗面 Kimi",
+    "https://api.moonshot.cn/v1/chat/completions",
+    "kimi-k2.5"
+  ],
+  "p4": [
+    "豆包 · 火山方舟",
+    "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
+    ""
+  ],
+  "p5": [
+    "腾讯混元",
+    "https://api.hunyuan.cloud.tencent.com/v1/chat/completions",
+    "hunyuan-turbos-latest"
+  ],
+  "p6": [
+    "百度千帆",
+    "https://qianfan.baidubce.com/v2/chat/completions",
+    "ernie-4.5-turbo-128k"
+  ],
+  "p7": [
+    "MiniMax 中国",
+    "https://api.minimaxi.com/v1/chat/completions",
+    "MiniMax-M2"
+  ],
+  "p8": [
+    "硅基流动",
+    "https://api.siliconflow.cn/v1/chat/completions",
+    "Qwen/Qwen3-8B"
+  ],
+  "p9": [
+    "讯飞星火",
+    "https://spark-api-open.xf-yun.com/v1/chat/completions",
+    "generalv3.5"
+  ],
+  "p10": [
+    "阶跃星辰",
+    "https://api.stepfun.com/v1/chat/completions",
+    "step-2-16k"
+  ],
+  "p11": [
+    "零一万物",
+    "https://api.lingyiwanwu.com/v1/chat/completions",
+    "yi-large"
+  ],
+  "p12": [
+    "魔搭 ModelScope",
+    "https://api-inference.modelscope.cn/v1/chat/completions",
+    "Qwen/Qwen3-8B"
+  ],
+  "p13": [
+    "百川",
+    "https://api.baichuan-ai.com/v1/chat/completions",
+    "Baichuan4"
+  ],
+  "p14": [
+    "无问芯穹",
+    "https://cloud.infini-ai.com/maas/v1/chat/completions",
+    ""
+  ],
+  "p15": [
+    "Google Gemini",
+    "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+    "gemini-2.5-flash"
+  ],
+  "p16": [
+    "OpenRouter",
+    "https://openrouter.ai/api/v1/chat/completions",
+    ""
+  ],
+  "p17": [
+    "Mistral",
+    "https://api.mistral.ai/v1/chat/completions",
+    "mistral-small-latest"
+  ],
+  "p18": [
+    "Groq",
+    "https://api.groq.com/openai/v1/chat/completions",
+    "llama-3.3-70b-versatile"
+  ],
+  "p19": [
+    "xAI Grok",
+    "https://api.x.ai/v1/chat/completions",
+    ""
+  ],
+  "p20": [
+    "Together AI",
+    "https://api.together.xyz/v1/chat/completions",
+    ""
+  ],
+  "p21": [
+    "Fireworks AI",
+    "https://api.fireworks.ai/inference/v1/chat/completions",
+    ""
+  ],
+  "p22": [
+    "Perplexity",
+    "https://api.perplexity.ai/chat/completions",
+    "sonar"
+  ],
+  "p23": [
+    "NVIDIA NIM",
+    "https://integrate.api.nvidia.com/v1/chat/completions",
+    ""
+  ],
+  "p24": [
+    "Cerebras",
+    "https://api.cerebras.ai/v1/chat/completions",
+    ""
+  ],
+  "p25": [
+    "GitHub Models",
+    "https://models.github.ai/inference/chat/completions",
+    ""
+  ],
+  "p26": [
+    "LM Studio",
+    "http://127.0.0.1:1234/v1/chat/completions",
+    ""
+  ],
+  "p27": [
+    "vLLM",
+    "http://127.0.0.1:8000/v1/chat/completions",
+    ""
+  ],
+  "p28": [
+    "LocalAI",
+    "http://127.0.0.1:8080/v1/chat/completions",
+    ""
+  ],
+  "dify": [
+    "Dify · 对话应用",
+    "https://api.dify.ai/v1/chat-messages",
+    ""
+  ],
+  "flow": [
+    "Dify · 工作流",
+    "https://api.dify.ai/v1/workflows/run",
+    ""
+  ],
+  "n8n": [
+    "n8n",
+    "",
+    ""
+  ],
+  "make": [
+    "Make",
+    "",
+    ""
+  ],
+  "zap": [
+    "Zapier",
+    "",
+    ""
+  ],
+  "flowise": [
+    "Flowise Prediction",
+    "",
+    ""
+  ],
+  "feishu": [
+    "飞书群机器人 · 文本",
+    "",
+    ""
+  ],
+  "ding": [
+    "钉钉群机器人 · 文本",
+    "",
+    ""
+  ],
+  "wx": [
+    "企业微信群机器人 · 文本",
+    "",
+    ""
+  ]
+}
