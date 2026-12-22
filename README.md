@@ -1,4 +1,24 @@
-# CutFlow 3.0 使用说明
+# CutFlow 3.0 · 本地优先的视频自动成片工具包
+
+把一个文件夹里的录屏、图片和口播丢进去，按「口播 / 精华 / 顺序拼接」三种片型自动剪出一支成片：切片、拼接、烧字幕、混音、质检全部在本机 FFmpeg 完成，素材不出本机。
+
+**在线演示** · [打开剪辑工作台](https://unkoi-ynz.github.io/CutFlow/CutFlow.html) ｜ **项目介绍页** · [GitHub Pages](https://unkoi-ynz.github.io/CutFlow/) ｜ **实测样片** · [sample/delivery](sample/delivery/607ab0f38670b5f9/film.mp4)
+
+| 能力 | 说明 |
+| --- | --- |
+| 三种自动成片片型 | 口播去长静音、精华取每段高光、顺序拼接保留完整段落；尾数对齐 30fps，输出 H.264 + AAC |
+| 本地引擎 | `skills/cutflow/scripts/cut.py` 负责切片、拼接、烧字幕、混音与质检，原片只读，计划与字幕自动备份 |
+| 单文件工作台 | `CutFlow.html` 自包含前端，可双击直接做规划、改镜头、导出工程 JSON |
+| 本机助手 | `bridge.py` 在浏览器与本地渲染链路之间搭桥，仅在启动时选定的目录内处理相对路径 |
+| Agent 可复用 | 四个技能包（引擎 / 教程 / 动效 / 作品展示）+ 协议文档，Agent 装上即可按约定调度引擎 |
+| 连接外部 AI | 内置 29 个兼容端点与 9 个工具预设，密钥不写入工程与 localStorage |
+| 边界 | 单项目 ≤ 120 镜、≤ 600 秒；不自动转录字幕；原素材清晰度不会凭空提升 |
+
+技术栈：Python 3.9+ · FFmpeg 7.x（libx264 / libass / AAC）· 原生 HTML/CSS/JS · `cutflow/1` JSON 工程格式 · Windows / macOS / Linux。
+
+---
+
+## 使用说明
 
 1. 解压完整文件夹。Windows 双击 Start-Windows.cmd，macOS 打开 Start.command，Linux 运行 sh Start.command。首次联网补齐缺项并安装四个技能。已有依赖不会重新安装。选择素材文件夹，或将素材放进 Inbox 后取消选目录。已有 assets 子目录时只读该目录。
 2. 浏览器点「自动成片」，选择口播、精华或拼接，点「一键成片」。独立打开 HTML 只能做规划或连接外部接口。无选目录窗口时可使用 Inbox 或指定目录启动。素材按文件名数字顺序排列，图片 3 秒，原声按切点保留。竖拍优先用竖版，其他画幅补边。计划、剪后原声、字幕与原片一起备份。原片只读。
